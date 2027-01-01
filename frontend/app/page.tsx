@@ -3,8 +3,6 @@ import { useState } from "react";
 import Navbar from "./components/Navbar";
 import StatisticsCard from "./components/StatisticsCard";
 import BeneficiaryTable from "./components/BeneficiaryTable";
-import Sidebar from "./components/Sidebar";
-import Header from "./components/Header";
 
 export default function Home() {
   const [name, setName] = useState("");
@@ -21,9 +19,7 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-gray-100">
-      <Header />
-      <Sidebar />
-      <div className="max-w-5xl mx-auto flex flex-col gap-3">
+      {/* <div className="max-w-5xl mx-auto flex flex-col gap-3">
         <h1 className="text-2xl font-bold text-gray-900">Wootlab Dashboard</h1>
         <Navbar />
         <p className="text-gray-500 mt-2">
@@ -83,7 +79,7 @@ export default function Home() {
         <div className="text-gray-900">
           <BeneficiaryTable />
         </div>
-      </div>
+      </div> */}
     </main>
   );
 }
